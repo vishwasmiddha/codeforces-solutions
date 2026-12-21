@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 463 | 33 |
+| 464 | 33 |
 
 ---
 
@@ -17,7 +17,7 @@
 - [binary search](#binary-search) (42)
 - [bitmasks](#bitmasks) (23)
 - [brute force](#brute-force) (89)
-- [chinese remainder theorem](#chinese-remainder-theorem) (1)
+- [chinese remainder theorem](#chinese-remainder-theorem) (2)
 - [combinatorics](#combinatorics) (12)
 - [communication](#communication) (3)
 - [constructive algorithms](#constructive-algorithms) (95)
@@ -33,9 +33,9 @@
 - [hashing](#hashing) (4)
 - [implementation](#implementation) (147)
 - [interactive](#interactive) (8)
-- [math](#math) (170)
+- [math](#math) (171)
 - [matrices](#matrices) (2)
-- [number theory](#number-theory) (40)
+- [number theory](#number-theory) (41)
 - [probabilities](#probabilities) (2)
 - [schedules](#schedules) (2)
 - [shortest paths](#shortest-paths) (6)
@@ -253,6 +253,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1993F1 | [Dyn-scripted Robot (Easy Version)](https://codeforces.com/contest/1993/problem/F1) | 2400 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/1993/F1%20-%20Dyn-scripted%20Robot%20(Easy%20Version)/solution.cpp) |
+| 1993F2 | [Dyn-scripted Robot (Hard Version)](https://codeforces.com/contest/1993/problem/F2) | 2800 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/1993/F2%20-%20Dyn-scripted%20Robot%20(Hard%20Version)/solution.cpp) |
 
 ### combinatorics
 
@@ -1030,6 +1031,7 @@
 | 1968A | [Maximize?](https://codeforces.com/contest/1968/problem/A) | 800 | [PyPy 3-64](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/1968/A%20-%20Maximize%3F/solution.txt) |
 | 1980E | [Permutation of Rows and Columns](https://codeforces.com/contest/1980/problem/E) | 1600 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/1980/E%20-%20Permutation%20of%20Rows%20and%20Columns/solution.cpp) |
 | 1993F1 | [Dyn-scripted Robot (Easy Version)](https://codeforces.com/contest/1993/problem/F1) | 2400 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/1993/F1%20-%20Dyn-scripted%20Robot%20(Easy%20Version)/solution.cpp) |
+| 1993F2 | [Dyn-scripted Robot (Hard Version)](https://codeforces.com/contest/1993/problem/F2) | 2800 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/1993/F2%20-%20Dyn-scripted%20Robot%20(Hard%20Version)/solution.cpp) |
 | 1996F | [Bomb](https://codeforces.com/contest/1996/problem/F) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/1996/F%20-%20Bomb/solution.cpp) |
 | 1999A | [A+B Again?](https://codeforces.com/contest/1999/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/1999/A%20-%20A%2BB%20Again%3F/solution.cpp) |
 | 2009A | [Minimize!](https://codeforces.com/contest/2009/problem/A) | 800 | [Python 3](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2009/A%20-%20Minimize!/solution.py) |
@@ -1173,6 +1175,7 @@
 | 1926E | [Vlad and an Odd Ordering](https://codeforces.com/contest/1926/problem/E) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/1926/E%20-%20Vlad%20and%20an%20Odd%20Ordering/solution.cpp) |
 | 1968A | [Maximize?](https://codeforces.com/contest/1968/problem/A) | 800 | [PyPy 3-64](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/1968/A%20-%20Maximize%3F/solution.txt) |
 | 1993F1 | [Dyn-scripted Robot (Easy Version)](https://codeforces.com/contest/1993/problem/F1) | 2400 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/1993/F1%20-%20Dyn-scripted%20Robot%20(Easy%20Version)/solution.cpp) |
+| 1993F2 | [Dyn-scripted Robot (Hard Version)](https://codeforces.com/contest/1993/problem/F2) | 2800 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/1993/F2%20-%20Dyn-scripted%20Robot%20(Hard%20Version)/solution.cpp) |
 | 2021B | [Maximize Mex](https://codeforces.com/contest/2021/problem/B) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2021/B%20-%20Maximize%20Mex/solution.cpp) |
 | 2043B | [Digits](https://codeforces.com/contest/2043/problem/B) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2043/B%20-%20Digits/solution.cpp) |
 | 2048A | [Kevin and Combination Lock](https://codeforces.com/contest/2048/problem/A) | 800 | [PyPy 3-64](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2048/A%20-%20Kevin%20and%20Combination%20Lock/solution.txt) |
