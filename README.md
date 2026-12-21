@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 461 | 32 |
+| 462 | 32 |
 
 ---
 
@@ -21,20 +21,20 @@
 - [communication](#communication) (3)
 - [constructive algorithms](#constructive-algorithms) (94)
 - [data structures](#data-structures) (29)
-- [dfs and similar](#dfs-and-similar) (16)
-- [dp](#dp) (56)
+- [dfs and similar](#dfs-and-similar) (17)
+- [dp](#dp) (57)
 - [dsu](#dsu) (5)
 - [games](#games) (19)
 - [geometry](#geometry) (10)
 - [graph matchings](#graph-matchings) (5)
 - [graphs](#graphs) (24)
-- [greedy](#greedy) (211)
+- [greedy](#greedy) (212)
 - [hashing](#hashing) (4)
 - [implementation](#implementation) (147)
 - [interactive](#interactive) (8)
-- [math](#math) (168)
+- [math](#math) (169)
 - [matrices](#matrices) (2)
-- [number theory](#number-theory) (38)
+- [number theory](#number-theory) (39)
 - [probabilities](#probabilities) (2)
 - [schedules](#schedules) (2)
 - [shortest paths](#shortest-paths) (6)
@@ -42,7 +42,7 @@
 - [string suffix structures](#string-suffix-structures) (1)
 - [strings](#strings) (45)
 - [ternary search](#ternary-search) (2)
-- [trees](#trees) (12)
+- [trees](#trees) (13)
 - [two pointers](#two-pointers) (32)
 
 ---
@@ -424,6 +424,7 @@
 | 2143C | [Max Tree](https://codeforces.com/contest/2143/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2143/C%20-%20Max%20Tree/solution.cpp) |
 | 2154D | [Catshock](https://codeforces.com/contest/2154/problem/D) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2154/D%20-%20Catshock/solution.cpp) |
 | 2184F | [Cherry Tree](https://codeforces.com/contest/2184/problem/F) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2184/F%20-%20Cherry%20Tree/solution.cpp) |
+| 2266G | [Modular Tree](https://codeforces.com/contest/2266/problem/G) | 2200 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2266/G%20-%20Modular%20Tree/solution.cpp) |
 
 ### dp
 
@@ -485,6 +486,7 @@
 | 2232C1 | [Seating Arrangement (Easy Version)](https://codeforces.com/contest/2232/problem/C1) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2232/C1%20-%20Seating%20Arrangement%20(Easy%20Version)/solution.cpp) |
 | 2233C | [Cost of a Bracket Sequence](https://codeforces.com/contest/2233/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2233/C%20-%20Cost%20of%20a%20Bracket%20Sequence/solution.cpp) |
 | 2238B | [Crimson Triples](https://codeforces.com/contest/2238/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2238/B%20-%20Crimson%20Triples/solution.cpp) |
+| 2266G | [Modular Tree](https://codeforces.com/contest/2266/problem/G) | 2200 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2266/G%20-%20Modular%20Tree/solution.cpp) |
 
 ### dsu
 
@@ -789,6 +791,7 @@
 | 2237D | [Fullmetal Bitchemist](https://codeforces.com/contest/2237/problem/D) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2237/D%20-%20Fullmetal%20Bitchemist/solution.cpp) |
 | 2238A | [Another Puzzle from Papyrus](https://codeforces.com/contest/2238/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2238/A%20-%20Another%20Puzzle%20from%20Papyrus/solution.cpp) |
 | 2240A | [Another Popcount Problem](https://codeforces.com/contest/2240/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2240/A%20-%20Another%20Popcount%20Problem/solution.cpp) |
+| 2266G | [Modular Tree](https://codeforces.com/contest/2266/problem/G) | 2200 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2266/G%20-%20Modular%20Tree/solution.cpp) |
 
 ### hashing
 
@@ -1136,6 +1139,7 @@
 | 2237D | [Fullmetal Bitchemist](https://codeforces.com/contest/2237/problem/D) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2237/D%20-%20Fullmetal%20Bitchemist/solution.cpp) |
 | 2238A | [Another Puzzle from Papyrus](https://codeforces.com/contest/2238/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2238/A%20-%20Another%20Puzzle%20from%20Papyrus/solution.cpp) |
 | 2238B | [Crimson Triples](https://codeforces.com/contest/2238/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2238/B%20-%20Crimson%20Triples/solution.cpp) |
+| 2266G | [Modular Tree](https://codeforces.com/contest/2266/problem/G) | 2200 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2266/G%20-%20Modular%20Tree/solution.cpp) |
 
 ### matrices
 
@@ -1186,6 +1190,7 @@
 | 2210C2 | [A Simple GCD Problem (Hard Version)](https://codeforces.com/contest/2210/problem/C2) | 2100 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2210/C2%20-%20A%20Simple%20GCD%20Problem%20(Hard%20Version)/solution.cpp) |
 | 2218D | [The 67th OEIS Problem](https://codeforces.com/contest/2218/problem/D) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2218/D%20-%20The%2067th%20OEIS%20Problem/solution.cpp) |
 | 2238B | [Crimson Triples](https://codeforces.com/contest/2238/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2238/B%20-%20Crimson%20Triples/solution.cpp) |
+| 2266G | [Modular Tree](https://codeforces.com/contest/2266/problem/G) | 2200 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2266/G%20-%20Modular%20Tree/solution.cpp) |
 
 ### probabilities
 
@@ -1357,6 +1362,7 @@
 | 2179F | [Blackslex and Another RGB Walking](https://codeforces.com/contest/2179/problem/F) | 2000 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2179/F%20-%20Blackslex%20and%20Another%20RGB%20Walking/solution.cpp) |
 | 2184F | [Cherry Tree](https://codeforces.com/contest/2184/problem/F) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2184/F%20-%20Cherry%20Tree/solution.cpp) |
 | 2218F | [The 67th Tree Problem](https://codeforces.com/contest/2218/problem/F) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2218/F%20-%20The%2067th%20Tree%20Problem/solution.cpp) |
+| 2266G | [Modular Tree](https://codeforces.com/contest/2266/problem/G) | 2200 | [C++23 (GCC 14-64, msys2)](https://github.com/vishwasmiddha/codeforces-solutions/blob/HEAD/2266/G%20-%20Modular%20Tree/solution.cpp) |
 
 ### two pointers
 
